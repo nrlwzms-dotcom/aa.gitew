@@ -1,0 +1,6 @@
+{
+  "name": "Audit Planning & Work Tracker System (APWTS)",
+  "description": "Centralised audit planning, Excel import, 7-stage audit work tracker, 3-day deadline alerts, company & staff directory, and management reporting for AA ASSOCIATES.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
